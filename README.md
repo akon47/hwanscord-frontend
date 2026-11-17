@@ -5,7 +5,7 @@
 A Discord-like chat app for a small group of friends: text channels, direct messages, voice channels and screen sharing.
 This repository is the web client (Vue 3). The API lives in [hwanscord-backend](https://github.com/akon47/hwanscord-backend).
 
-**Live:** https://hwanscord.kimhwan.kr/
+**Live:** https://hwanscord.kimhwan.com/
 
 ## Features
 
@@ -69,7 +69,7 @@ docs/DESIGN.md  feature and design spec
 ## Deployment
 
 ```
-git push (master) → Jenkins (build.kimhwan.kr, job hwanscord-frontend)
+git push (master) → Jenkins (build.kimhwan.com, job hwanscord-frontend)
   → docker build --target test     (lint + typecheck + tests)
   → docker build --target runtime  (nginx image with the built SPA)
   → Docker Hub akon47/hwanscord-frontend:<build>

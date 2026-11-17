@@ -1,5 +1,5 @@
 // hwanscord-frontend CI/CD:
-//   GitHub push (master) → Jenkins (build.kimhwan.kr) → lint/typecheck/tests in `docker build --target test`
+//   GitHub push (master) → Jenkins (build.kimhwan.com) → lint/typecheck/tests in `docker build --target test`
 //   → image akon47/hwanscord-frontend → Docker Hub → ssh into the VM (10.10.10.75) → docker compose pull/up → smoke test.
 // The Dockerfile keeps the `test` stage last so the legacy (non-BuildKit) builder does not re-run it for `--target runtime`.
 pipeline {

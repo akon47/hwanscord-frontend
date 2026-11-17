@@ -5,7 +5,7 @@
 친구들끼리 쓰는 디스코드 같은 채팅 앱입니다. 채팅 채널, 다이렉트 메시지, 음성 채널, 화면 공유를 지원합니다.
 이 저장소는 웹 클라이언트(Vue 3)이고, API 는 [hwanscord-backend](https://github.com/akon47/hwanscord-backend) 에 있습니다.
 
-**접속:** https://hwanscord.kimhwan.kr/
+**접속:** https://hwanscord.kimhwan.com/
 
 ## 기능
 
@@ -54,7 +54,7 @@ npm run build        # dist/ 로 운영 빌드
 ## 배포
 
 ```
-master 에 push → Jenkins(build.kimhwan.kr, 잡 hwanscord-frontend)
+master 에 push → Jenkins(build.kimhwan.com, 잡 hwanscord-frontend)
   → docker build --target test     (lint + 타입 검사 + 테스트)
   → docker build --target runtime  (빌드된 SPA 를 담은 nginx 이미지)
   → Docker Hub akon47/hwanscord-frontend:<빌드 번호>

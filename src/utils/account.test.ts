@@ -13,7 +13,7 @@ import {
 
 describe('form validation', () => {
   it.each([
-    ['me@kimhwan.kr', true],
+    ['me@kimhwan.com', true],
     ['  Me@Example.COM ', true],
     ['a.b+tag@sub.example.co', true],
     ['no-at-sign', false],
@@ -41,7 +41,7 @@ describe('form validation', () => {
 
 describe('maskEmail', () => {
   it.each([
-    ['hwan@kimhwan.kr', 'h**n@kimhwan.kr'],
+    ['hwan@kimhwan.com', 'h**n@kimhwan.com'],
     ['ab@x.io', 'a*@x.io'],
     ['a@x.io', 'a*@x.io'],
     ['averyverylongname@x.io', 'a******e@x.io'],
